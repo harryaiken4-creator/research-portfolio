@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc" font-family="system-ui,sans-serif">
+<title id="title">Ford: company cash under inventory expansion</title>
+<desc id="desc">Cash decreases from $25.3bn to $20.4bn under a 30% inventory shock; the management cash target is $20bn.</desc>
+<rect width="760" height="420" fill="white"/>
+<text x="32" y="35" font-size="22" font-weight="600" fill="#192b36">The working-capital cost of resilience</text>
+<text x="32" y="61" font-size="15" fill="#667085">Ford company cash (US$bn) | 30 September 2026</text>
+<path d="M65 330H735" stroke="#e2e8ec"/><text x="55" y="335" text-anchor="end" font-size="13" fill="#667085">0</text>
+<path d="M65 290H735" stroke="#e2e8ec"/><text x="55" y="295" text-anchor="end" font-size="13" fill="#667085">5</text>
+<path d="M65 250H735" stroke="#e2e8ec"/><text x="55" y="255" text-anchor="end" font-size="13" fill="#667085">10</text>
+<path d="M65 210H735" stroke="#e2e8ec"/><text x="55" y="215" text-anchor="end" font-size="13" fill="#667085">15</text>
+<path d="M65 170H735" stroke="#e2e8ec"/><text x="55" y="175" text-anchor="end" font-size="13" fill="#667085">20</text>
+<path d="M65 130H735" stroke="#e2e8ec"/><text x="55" y="135" text-anchor="end" font-size="13" fill="#667085">25</text>
+<path d="M65 90H735" stroke="#e2e8ec"/><text x="55" y="95" text-anchor="end" font-size="13" fill="#667085">30</text>
+<rect x="96" y="127.60" width="84" height="202.40" fill="#456a70"/><text x="138" y="117.60" text-anchor="middle" font-size="17" font-weight="600" fill="#192b36">25.3</text><text x="138" y="354" text-anchor="middle" font-size="15" fill="#192b36">Reported</text>
+<rect x="228" y="134.09" width="84" height="195.91" fill="#456a70"/><text x="270" y="124.09" text-anchor="middle" font-size="17" font-weight="600" fill="#192b36">24.5</text><text x="270" y="354" text-anchor="middle" font-size="15" fill="#192b36">+5%</text>
+<rect x="360" y="140.59" width="84" height="189.41" fill="#456a70"/><text x="402" y="130.59" text-anchor="middle" font-size="17" font-weight="600" fill="#192b36">23.7</text><text x="402" y="354" text-anchor="middle" font-size="15" fill="#192b36">+10%</text>
+<rect x="492" y="153.57" width="84" height="176.43" fill="#456a70"/><text x="534" y="143.57" text-anchor="middle" font-size="17" font-weight="600" fill="#192b36">22.1</text><text x="534" y="354" text-anchor="middle" font-size="15" fill="#192b36">+20%</text>
+<rect x="624" y="166.56" width="84" height="163.44" fill="#456a70"/><text x="666" y="156.56" text-anchor="middle" font-size="17" font-weight="600" fill="#192b36">20.4</text><text x="666" y="354" text-anchor="middle" font-size="15" fill="#192b36">+30%</text>
+<path d="M65 170.00H735" stroke="#a36a30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="735" y="382" text-anchor="end" font-size="14" fill="#a36a30">Dashed line: $20bn management cash target</text>
+<text x="65" y="404" font-size="12" fill="#667085">Inventory increases are illustrative; all additional inventory is cash-funded.</text>
+</svg>
