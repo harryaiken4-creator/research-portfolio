@@ -1,0 +1,5 @@
+metric,value,unit,as_of,source_section,source_url
+inventory,16.232,USD billions,2026-09-30,Note 9 and supplemental balance sheet company excluding Ford Credit,https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm
+company_cash,25.3,USD billions,2026-09-30,MD&A Liquidity and Capital Resources,https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm
+cash_target,20,USD billions,2026-09-30,MD&A Liquidity and Capital Resources,https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm
+company_liquidity,46.4,USD billions,2026-09-30,MD&A Liquidity and Capital Resources,https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm
