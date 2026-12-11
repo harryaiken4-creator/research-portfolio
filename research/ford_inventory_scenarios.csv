@@ -1,0 +1,6 @@
+inventory_increase_pct,incremental_inventory_usd_bn,remaining_company_cash_usd_bn,cash_above_target_usd_bn,initial_cash_cushion_consumed_pct
+0,0.0000,25.3000,5.3000,0.00
+5,0.8116,24.4884,4.4884,15.31
+10,1.6232,23.6768,3.6768,30.63
+20,3.2464,22.0536,2.0536,61.25
+30,4.8696,20.4304,0.4304,91.88
